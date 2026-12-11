@@ -2,12 +2,13 @@
 
 > 做点小工具，然后把边界和代价写清楚。
 
-**在做：** DeepSeek Harness（DSH）插件 · 安卓与鸿蒙的自动化桥 · 一个公开的想法档案
+**在做：** 命令行小工具 · DeepSeek Harness（DSH）插件 · 安卓与鸿蒙的自动化桥 · 一个公开的想法档案
 
 ## 现在在做的
 
 | 项目 | 一句话 | 状态 |
 |---|---|---|
+| [gh-login-tui](https://github.com/ZJ929-max/gh-login-tui) | `gh auth login` 的中文 TUI 向导：零依赖、国内网络体检、应急预案 | v1.0.0 |
 | [dsh-plugins](https://github.com/ZJ929-max/dsh-plugins) | DSH 插件整合包：一次装齐 / 按需单装的元包与索引 | 可用 |
 | [dsh-agent-bus](https://github.com/ZJ929-max/dsh-agent-bus) | 让同一 profile 的会话互相留言（名字 / 标题 / 标记三层身份） | 维护中 |
 | [tokeneconomizer-dsh](https://github.com/ZJ929-max/tokeneconomizer-dsh) | DSH 的省钱机制移植：micro-skills / loop guard / 工具折叠 | 维护中 |
